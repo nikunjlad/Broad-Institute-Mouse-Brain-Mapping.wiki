@@ -1,0 +1,1 @@
+Following are the configuration details about the project
