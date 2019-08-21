@@ -1,2 +1,2 @@
-Welcome to the Broad-Institute-Mouse-Brain-Mapping wiki!
+This page content project configuration information.
 
