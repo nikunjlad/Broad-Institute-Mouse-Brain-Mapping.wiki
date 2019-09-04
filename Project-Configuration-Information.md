@@ -1,6 +1,6 @@
 The project is configured in the following directory hierarchical structure
 
-Root directory (Brain-Image-Mapping)
+Root directory (Brain-Image-Mapping) </br>
   |__ bin
       |__ Binary .npy data generated if they don't exist during runtime
   |__ data
