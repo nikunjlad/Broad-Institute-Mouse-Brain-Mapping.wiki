@@ -20,11 +20,9 @@ The project is configured in the following directory hierarchical structure
 5. **output** : Directory to hold anything output by the code during runtime, this can be plots, models or anything significant to help us infer things post run time execution.
 
 6. **src** : This directory has 3 folders as follows - <br>
-<emsp><emsp>1. **configurations** : This folder contains configuration information which acts as user configurable parameters during an end-to-end system development. A config.ini files holds configurable parameters which can be changed based on needs so that the developer need not interfere with the code files for smaller manipulations. It also contains a default config file which shows the default configurations which we should keep in case user does not pass any parameter.<br>
-
-<emsp><emsp>2. **main** : This directory contains all the classes and main scripts required for program execution. <br>
-
-<emsp><emsp>3. **notebooks** : contains ipython notebooks which are used occasionally for debugging and researching a segment of code or testing any small piece of program before integrating into the bigger pipeline
+<emsp><emsp>1. **configurations** : This folder contains configuration information which acts as user configurable parameters during an end-to-end system development. A config.ini files holds configurable parameters which can be changed based on needs so that the developer need not interfere with the code files for smaller manipulations. It also contains a default config file which shows the default configurations which we should keep in case user does not pass any parameter.<br><br>
+<emsp><emsp>2. **main** : This directory contains all the classes and main scripts required for program execution. <br><br>
+<emsp><emsp>3. **notebooks** : contains ipython notebooks which are used occasionally for debugging and researching a segment of code or testing any small piece of program before integrating into the bigger pipeline<br>
 
 7. **temp** : Temporary folder to hold temporary files, masks or images generated during runtime which needs to be written to disk during run-time but not necessarily required in future. This folder needs to be cleared time to time in order to avoid disk space consumption.
   
