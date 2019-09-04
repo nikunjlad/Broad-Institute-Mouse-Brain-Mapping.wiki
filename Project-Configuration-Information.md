@@ -1,3 +1,3 @@
 The project is configured in the following directory hierarchical structure
 
-![Directory Tree](https://octodex.github.com/images/yaktocat.png)
+![Directory Tree](https://github.com/nikunjlad/Broad-Institute-Mouse-Brain-Mapping/tree/master/asset/dir_tree.png)
